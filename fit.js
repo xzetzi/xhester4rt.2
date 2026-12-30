@@ -1,0 +1,1 @@
+function fit(){const m=document.querySelector('main'),w=document.documentElement.clientWidth,s=w>700?w/1440*0.8:Math.min(w/(2*m.dataset.half),w/800)*0.92;m.style.zoom=s;m.style.marginLeft=(w/s-1440)/2+'px'}fit();addEventListener('resize',fit)
